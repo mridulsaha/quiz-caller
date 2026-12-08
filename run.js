@@ -35,6 +35,7 @@ const subjectName = {
   3922: "Operating System",
   3925: "Simulation Modeling and Analysis Section A",
   3972: "Simulation Modeling and Analysis Lab Section A",
+  4221: "Skill Internship Program (Soft Skill)",
 };
 
 const emails = (process.env.EMAILS || "")
